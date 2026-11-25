@@ -4,6 +4,9 @@
 #include "Fecha.h"
 
 class Recepcion {
+public:
+ enum Estado { PENDIENTE = 0, CONFIRMADA = 1 };
+
 private:
  int _idRecepcion;
  int _idCliente;
@@ -25,6 +28,8 @@ public:
  void setEstado(int valor);
  bool getEliminado() const;
  void setEliminado(bool valor);
+ bool confirmar();
+ bool anular();
 };
 #endif
 

@@ -4,6 +4,10 @@
 #include "Fecha.h"
 
 class Pedido {
+public:
+ enum Estado { RECIBIDO = 0, EN_PREPARACION = 1, PICKING_COMPLETADO = 2,
+               PACKING_COMPLETADO = 3, PREPARADO = 4, DESPACHADO = 5, ENTREGADO = 6 };
+
 private:
  int _idPedido;
  int _idCliente;
@@ -34,6 +38,8 @@ public:
  void setEstado(int valor);
  bool getEliminado() const;
  void setEliminado(bool valor);
+ bool cambiarEstado(int nuevoEstado);
+ bool cancelar();
 };
 #endif
 

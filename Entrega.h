@@ -4,6 +4,9 @@
 #include "Fecha.h"
 
 class Entrega {
+public:
+ enum Estado { NO_REALIZADA = 0, EXITOSA = 1 };
+
 private:
  int _idEntrega;
  int _idPaquete;
@@ -28,6 +31,10 @@ public:
  void setEstado(int valor);
  const char *getMotivo() const;
  void setMotivo(const char *valor);
+ bool asignar(int idChofer, int idVehiculo);
+ bool registrarExitosa();
+ bool registrarFallida(const char *motivo);
+ bool fueExitosa() const;
 };
 #endif
 
