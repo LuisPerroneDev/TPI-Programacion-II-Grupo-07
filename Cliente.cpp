@@ -46,3 +46,10 @@ void Cliente::setDomicilio(const char *valor) {
 bool Cliente::getEliminado() const {return _eliminado;}
 void Cliente::setEliminado(bool valor) {_eliminado=valor;}
 
+void Cliente::darDeBaja(){
+    _eliminado = true;
+}
+void Cliente::darDeAlta(){
+    _eliminado = false;
+
+}
