@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="TPI Grupo 7" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/TPI_Grupo_7" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/TPI_Grupo_7" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="Archivo.cpp" />
+		<Unit filename="Archivo.h" />
+		<Unit filename="Chofer.cpp" />
+		<Unit filename="Chofer.h" />
+		<Unit filename="Cliente.cpp" />
+		<Unit filename="Cliente.h" />
+		<Unit filename="DetallePaquete.cpp" />
+		<Unit filename="DetallePaquete.h" />
+		<Unit filename="DetallePedido.cpp" />
+		<Unit filename="DetallePedido.h" />
+		<Unit filename="DetallePicking.cpp" />
+		<Unit filename="DetallePicking.h" />
+		<Unit filename="DetalleRecepcion.cpp" />
+		<Unit filename="DetalleRecepcion.h" />
+		<Unit filename="Entrega.cpp" />
+		<Unit filename="Entrega.h" />
+		<Unit filename="Fecha.cpp" />
+		<Unit filename="Fecha.h" />
+		<Unit filename="Paquete.cpp" />
+		<Unit filename="Paquete.h" />
+		<Unit filename="Pedido.cpp" />
+		<Unit filename="Pedido.h" />
+		<Unit filename="Picking.cpp" />
+		<Unit filename="Picking.h" />
+		<Unit filename="Producto.cpp" />
+		<Unit filename="Producto.h" />
+		<Unit filename="Recepcion.cpp" />
+		<Unit filename="Recepcion.h" />
+		<Unit filename="Sucursal.cpp" />
+		<Unit filename="Sucursal.h" />
+		<Unit filename="Vehiculo.cpp" />
+		<Unit filename="Vehiculo.h" />
+		<Unit filename="main.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

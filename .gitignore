@@ -1,0 +1,18 @@
+# Compilados de Code::Blocks (cada uno compila en su máquina)
+bin/
+obj/
+*.o
+*.exe
+
+# Archivos locales de Code::Blocks
+*.depend
+*.layout
+
+# Datos de trabajo de cada uno (los de ejemplo están en datos_ejemplo/)
+/*.dat
+*.bkp
+*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
