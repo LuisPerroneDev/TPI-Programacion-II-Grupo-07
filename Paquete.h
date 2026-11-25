@@ -4,6 +4,9 @@
 #include "Fecha.h"
 
 class Paquete {
+public:
+ enum Estado { PREPARADO = 0, DESPACHADO = 1, ENTREGADO = 2 };
+
 private:
  int _idPaquete;
  int _idPedido;
@@ -25,6 +28,9 @@ public:
  void setEstado(int valor);
  bool getEliminado() const;
  void setEliminado(bool valor);
+ bool cerrar(float peso);
+ bool despachar();
+ bool marcarEntregado();
 };
 #endif
 

@@ -3,6 +3,9 @@
 #define PRODUCTO_H
 #include "Fecha.h"
 class Producto {
+public:
+ enum Estado { DISPONIBLE = 1, SIN_STOCK = 2, BLOQUEADO = 3 };
+
 private:
  int _idProducto;
  int _idCliente;
@@ -34,6 +37,11 @@ public:
  bool getEliminado() const;
  void setEliminado(bool valor);
  int getStockDisponible() const;
+ void ingresarStock(int cantidad);
+ bool descontarStock(int cantidad);
+ bool bloquearStock(int cantidad);
+ bool desbloquearStock(int cantidad);
+ int getEstadoProducto() const;
 };
 #endif
 

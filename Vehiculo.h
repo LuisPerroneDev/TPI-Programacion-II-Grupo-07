@@ -28,6 +28,8 @@ public:
  void setDisponible(bool valor);
  bool getEliminado() const;
  void setEliminado(bool valor);
+ void darDeBaja();
+ void darDeAlta();
 };
 #endif
 

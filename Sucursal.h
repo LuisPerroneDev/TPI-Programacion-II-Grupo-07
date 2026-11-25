@@ -24,6 +24,8 @@ public:
  void setProvincia(const char *valor);
  bool getEliminado() const;
  void setEliminado(bool valor);
+ void darDeBaja();
+ void darDeAlta();
 };
 #endif
 
