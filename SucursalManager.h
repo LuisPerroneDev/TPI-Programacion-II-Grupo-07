@@ -5,9 +5,9 @@
 class SucursalManager {
 private:
  SucursalArchivo _archivo;
- void mostrar(const Sucursal &r);
  void cargarCampos(Sucursal &r, bool modificar);
 public:
+ void mostrar(const Sucursal &r);
  void cargar();
  void listar();
  void consultar();

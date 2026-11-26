@@ -23,3 +23,14 @@ void Recepcion::setEstado(int valor) {_estado=valor;}
 bool Recepcion::getEliminado() const {return _eliminado;}
 void Recepcion::setEliminado(bool valor) {_eliminado=valor;}
 
+
+bool Recepcion::confirmar(){
+ if(_estado!=PENDIENTE)return false;
+ _estado=CONFIRMADA;
+ return true;
+}
+bool Recepcion::anular(){
+ if(_estado!=PENDIENTE)return false;
+ _eliminado=true;
+ return true;
+}

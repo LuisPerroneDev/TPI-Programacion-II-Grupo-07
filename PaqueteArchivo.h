@@ -9,6 +9,7 @@ private:
 public:
  PaqueteArchivo();
  int cantidad() const;
+ const char *getNombre() const;
  bool leer(int pos, Paquete &reg) const;
  bool guardar(const Paquete &reg) const;
  bool modificar(int pos, const Paquete &reg) const;

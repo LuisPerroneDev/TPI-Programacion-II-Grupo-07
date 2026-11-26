@@ -45,3 +45,27 @@ bool Producto::getEliminado() const {return _eliminado;}
 void Producto::setEliminado(bool valor) {_eliminado=valor;}
 int Producto::getStockDisponible() const {return _stock-_stockBloqueado;}
 
+
+void Producto::ingresarStock(int cantidad){
+ if(cantidad>0)_stock+=cantidad;
+}
+bool Producto::descontarStock(int cantidad){
+ if(cantidad<=0||cantidad>getStockDisponible())return false;
+ _stock-=cantidad;
+ return true;
+}
+bool Producto::bloquearStock(int cantidad){
+ if(cantidad<0||_stockBloqueado+cantidad>_stock)return false;
+ _stockBloqueado+=cantidad;
+ return true;
+}
+bool Producto::desbloquearStock(int cantidad){
+ if(cantidad<0||cantidad>_stockBloqueado)return false;
+ _stockBloqueado-=cantidad;
+ return true;
+}
+int Producto::getEstadoProducto() const {
+ if(_stock==0)return SIN_STOCK;
+ if(getStockDisponible()==0)return BLOQUEADO;
+ return DISPONIBLE;
+}

@@ -10,3 +10,5 @@ int VehiculoArchivo::buscarPorId(int id) const {
  int pos;
  return _archivo.buscarPorId(id, pos, &reg) ? pos : -1;
 }
+
+const char *VehiculoArchivo::getNombre() const {return _archivo.getNombre();}

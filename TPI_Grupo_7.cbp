@@ -120,6 +120,8 @@
 		<Unit filename="VehiculoArchivo.h" />
 		<Unit filename="VehiculoManager.cpp" />
 		<Unit filename="VehiculoManager.h" />
+		<Unit filename="Menu.cpp" />
+		<Unit filename="Menu.h" />
 		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>

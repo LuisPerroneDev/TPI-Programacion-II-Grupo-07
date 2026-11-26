@@ -38,3 +38,6 @@ void Vehiculo::setDisponible(bool valor) {_disponible=valor;}
 bool Vehiculo::getEliminado() const {return _eliminado;}
 void Vehiculo::setEliminado(bool valor) {_eliminado=valor;}
 
+
+void Vehiculo::darDeBaja(){_eliminado=true;}
+void Vehiculo::darDeAlta(){_eliminado=false;}

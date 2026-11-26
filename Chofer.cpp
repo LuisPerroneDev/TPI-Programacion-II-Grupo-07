@@ -35,3 +35,6 @@ void Chofer::setTelefono(const char *valor) {
 bool Chofer::getEliminado() const {return _eliminado;}
 void Chofer::setEliminado(bool valor) {_eliminado=valor;}
 
+
+void Chofer::darDeBaja(){_eliminado=true;}
+void Chofer::darDeAlta(){_eliminado=false;}

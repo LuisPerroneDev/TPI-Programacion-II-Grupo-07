@@ -9,6 +9,7 @@ private:
 public:
  SucursalArchivo();
  int cantidad() const;
+ const char *getNombre() const;
  bool leer(int pos, Sucursal &reg) const;
  bool guardar(const Sucursal &reg) const;
  bool modificar(int pos, const Sucursal &reg) const;

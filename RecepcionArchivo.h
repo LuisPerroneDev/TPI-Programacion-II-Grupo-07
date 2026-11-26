@@ -9,6 +9,7 @@ private:
 public:
  RecepcionArchivo();
  int cantidad() const;
+ const char *getNombre() const;
  bool leer(int pos, Recepcion &reg) const;
  bool guardar(const Recepcion &reg) const;
  bool modificar(int pos, const Recepcion &reg) const;

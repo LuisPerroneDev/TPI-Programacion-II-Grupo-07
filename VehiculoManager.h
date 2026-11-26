@@ -5,9 +5,9 @@
 class VehiculoManager {
 private:
  VehiculoArchivo _archivo;
- void mostrar(const Vehiculo &r);
  void cargarCampos(Vehiculo &r, bool modificar);
 public:
+ void mostrar(const Vehiculo &r);
  void cargar();
  void listar();
  void consultar();

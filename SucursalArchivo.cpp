@@ -10,3 +10,5 @@ int SucursalArchivo::buscarPorId(int id) const {
  int pos;
  return _archivo.buscarPorId(id, pos, &reg) ? pos : -1;
 }
+
+const char *SucursalArchivo::getNombre() const {return _archivo.getNombre();}

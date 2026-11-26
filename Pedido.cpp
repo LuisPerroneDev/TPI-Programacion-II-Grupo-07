@@ -44,3 +44,14 @@ void Pedido::setEstado(int valor) {_estado=valor;}
 bool Pedido::getEliminado() const {return _eliminado;}
 void Pedido::setEliminado(bool valor) {_eliminado=valor;}
 
+
+bool Pedido::cambiarEstado(int nuevoEstado){
+ if(nuevoEstado<RECIBIDO||nuevoEstado>ENTREGADO)return false;
+ _estado=nuevoEstado;
+ return true;
+}
+bool Pedido::cancelar(){
+ if(_estado!=RECIBIDO)return false;
+ _eliminado=true;
+ return true;
+}

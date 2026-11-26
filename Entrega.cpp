@@ -30,3 +30,21 @@ void Entrega::setMotivo(const char *valor) {
  _motivo[sizeof(_motivo)-1]='\0';
 }
 
+
+bool Entrega::asignar(int idChofer, int idVehiculo){
+ if(idChofer<=0||idVehiculo<=0)return false;
+ _idChofer=idChofer;
+ _idVehiculo=idVehiculo;
+ return true;
+}
+bool Entrega::registrarExitosa(){
+ _estado=EXITOSA;
+ setMotivo("");
+ return true;
+}
+bool Entrega::registrarFallida(const char *motivo){
+ _estado=NO_REALIZADA;
+ setMotivo(motivo);
+ return true;
+}
+bool Entrega::fueExitosa() const {return _estado==EXITOSA;}

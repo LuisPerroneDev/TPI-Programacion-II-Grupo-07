@@ -39,3 +39,6 @@ void Sucursal::setProvincia(const char *valor) {
 bool Sucursal::getEliminado() const {return _eliminado;}
 void Sucursal::setEliminado(bool valor) {_eliminado=valor;}
 
+
+void Sucursal::darDeBaja(){_eliminado=true;}
+void Sucursal::darDeAlta(){_eliminado=false;}

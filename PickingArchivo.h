@@ -9,6 +9,7 @@ private:
 public:
  PickingArchivo();
  int cantidad() const;
+ const char *getNombre() const;
  bool leer(int pos, Picking &reg) const;
  bool guardar(const Picking &reg) const;
  bool modificar(int pos, const Picking &reg) const;

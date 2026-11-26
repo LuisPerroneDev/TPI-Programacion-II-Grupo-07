@@ -23,3 +23,19 @@ void Paquete::setEstado(int valor) {_estado=valor;}
 bool Paquete::getEliminado() const {return _eliminado;}
 void Paquete::setEliminado(bool valor) {_eliminado=valor;}
 
+
+bool Paquete::cerrar(float peso){
+ if(_estado!=PREPARADO||peso<=0)return false;
+ _peso=peso;
+ return true;
+}
+bool Paquete::despachar(){
+ if(_estado==ENTREGADO)return false;
+ _estado=DESPACHADO;
+ return true;
+}
+bool Paquete::marcarEntregado(){
+ if(_estado==ENTREGADO)return false;
+ _estado=ENTREGADO;
+ return true;
+}

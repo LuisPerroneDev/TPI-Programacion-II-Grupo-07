@@ -9,6 +9,7 @@ private:
 public:
  ChoferArchivo();
  int cantidad() const;
+ const char *getNombre() const;
  bool leer(int pos, Chofer &reg) const;
  bool guardar(const Chofer &reg) const;
  bool modificar(int pos, const Chofer &reg) const;

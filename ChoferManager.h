@@ -5,9 +5,9 @@
 class ChoferManager {
 private:
  ChoferArchivo _archivo;
- void mostrar(const Chofer &r);
  void cargarCampos(Chofer &r, bool modificar);
 public:
+ void mostrar(const Chofer &r);
  void cargar();
  void listar();
  void consultar();
